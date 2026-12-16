@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Naresh",
+        "age": 25,
+        "mobile": "9876543210"
+    },
+    {
+        "id": 2,
+        "name": "Rahul",
+        "age": 22,
+        "mobile": "9876543211"
+    },
+    {
+        "id": 3,
+        "name": "Amit",
+        "age": 23,
+        "mobile": "9876543212"
+    },
+    {
+        "id": 4,
+        "name": "Rohit",
+        "age": 24,
+        "mobile": "9876543213"
+    },
+    {
+        "id": 5,
+        "name": "Sumit",
+        "age": 21,
+        "mobile": "9876543214"
+    },
+    {
+        "id": 3,
+        "name": "Amit",
+        "age": 23,
+        "mobile": "9876543212"
+    }
+]
